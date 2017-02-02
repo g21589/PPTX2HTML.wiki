@@ -8,3 +8,4 @@ You can get more information of Office Open XML file format in
 And the standard ECMA-376
 * http://www.ecma-international.org/publications/standards/Ecma-376.htm
 * http://www.datypic.com/sc/ooxml/ss.html
+* https://raw.githubusercontent.com/OfficeDev/Open-XML-SDK/vNext/DocumentFormat.OpenXml/src/GeneratedCode/schemas_openxmlformats_org_presentationml_2006_main.cs
